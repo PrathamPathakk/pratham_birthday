@@ -1,0 +1,7 @@
+flask==3.0.3
+flask-socketio==5.5.1
+simple-websocket==1.1.0
+mediapipe==0.10.21
+numpy<2
+opencv-python-headless
+gunicorn==23.0.0
